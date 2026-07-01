@@ -1,0 +1,57 @@
+// Created with Visual MASM
+
+#include "\masm32\include\resource.h"
+1  24  DISCARDABLE	"C:\\Program Files (x86)\\Visual MASM\\Projects\\Intento2\\Manifest.xml"
+
+#define Label1 1000
+#define Label2 1001
+#define Label3 1002
+#define Label4 1003
+#define Label5 1004
+#define Label6 1005
+#define Label7 1006
+#define Label8 1007
+#define Label9 1008
+#define Label10 1009
+#define Label11 1010
+#define Label12 1011
+#define Label13 1012
+#define Label14 1013
+#define Label15 1014
+#define Label16 1015
+#define Label17 1016
+#define Label18 1017
+#define Label19 1018
+#define Label20 1019
+#define Button1 1020
+#define Button2 1021
+
+DesignForm DIALOGEX 0, 0, 216, 117
+STYLE  WS_CAPTION | WS_SIZEBOX | WS_SYSMENU | WS_MINIMIZEBOX | WS_MAXIMIZEBOX | WS_POPUP
+CAPTION "DesignForm"
+CLASS "DLGCLASS"
+FONT 20, "Times New Roman"
+{
+   RTEXT "000", Label1, 21, 35, 13, 10
+   RTEXT "000", Label2, 38, 35, 13, 10
+   RTEXT "000", Label3, 56, 35, 13, 10
+   RTEXT "000", Label4, 73, 35, 13, 10
+   RTEXT "000", Label5, 90, 35, 13, 10
+   RTEXT "000", Label6, 107, 35, 13, 10
+   RTEXT "000", Label7, 124, 35, 13, 10
+   RTEXT "000", Label8, 141, 35, 13, 10
+   RTEXT "000", Label9, 158, 35, 13, 10
+   RTEXT "000", Label10, 175, 35, 13, 10
+   RTEXT "000", Label11, 21, 78, 13, 10
+   RTEXT "000", Label12, 38, 78, 13, 10
+   RTEXT "000", Label13, 56, 78, 13, 10
+   RTEXT "000", Label14, 73, 78, 13, 10
+   RTEXT "000", Label15, 90, 78, 13, 10
+   RTEXT "000", Label16, 107, 78, 13, 10
+   RTEXT "000", Label17, 124, 78, 13, 10
+   RTEXT "000", Label18, 141, 78, 13, 10
+   RTEXT "000", Label19, 158, 78, 13, 10
+   RTEXT "000", Label20, 175, 78, 13, 10
+   PUSHBUTTON "Generar", Button1, 73, 2, 28, 13, BS_PUSHBUTTON | BS_CENTER 
+   PUSHBUTTON "Ordenar", Button2, 111, 2, 26, 13, BS_PUSHBUTTON | BS_CENTER 
+}

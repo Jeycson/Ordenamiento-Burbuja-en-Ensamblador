@@ -1,0 +1,23 @@
+{
+	"Version": 2,
+	"Group": {
+		"Name": "Intento2",
+		"Id": "2387419F-DBAF-4797-AF7A-8207B65BD7F2",
+		"Created": "19/06/2024 12:39:04 p. m.",
+		"FileName": "C:\\Program Files (x86)\\Visual MASM\\Projects\\Intento2\\Intento2.vmg",
+		"SelectedProjectId": "4E864AE5-0902-4847-9E41-5082EEBD845C",
+		"LastFileOpenId": "0B883B1E-A182-47D7-840C-79FB2D9BDA94",
+		"Projects": [
+			{
+				"Id": "4E864AE5-0902-4847-9E41-5082EEBD845C",
+				"Name": "Animacion.exe",
+				"FileName": "C:\\Program Files (x86)\\Visual MASM\\Projects\\Intento2\\Animacion.vmp"
+			}
+		],
+		"BuildOrder": [
+			{
+				"Id": "4E864AE5-0902-4847-9E41-5082EEBD845C"
+			}
+		]
+	}
+}

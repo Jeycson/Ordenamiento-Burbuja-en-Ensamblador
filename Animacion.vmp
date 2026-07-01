@@ -1,0 +1,90 @@
+{
+	"Version": 2,
+	"Project": {
+		"Name": "Animacion.exe",
+		"Id": "4E864AE5-0902-4847-9E41-5082EEBD845C",
+		"FileName": "C:\\Program Files (x86)\\Visual MASM\\Projects\\Intento2\\Animacion.vmp",
+		"Created": "19/06/2024 12:39:32 p. m.",
+		"Type": "ptWin32Dlg",
+		"PreAssembleEventCommandLine": "",
+		"AssembleEventCommandLine": "",
+		"PostAssembleEventCommandLine": "",
+		"PreLinkEventCommandLine": "",
+		"LinkEventCommandLine": "",
+		"AdditionalLinkSwitches": "",
+		"AdditionalLinkFiles": "",
+		"PostLinkEventCommandLine": "",
+		"LibraryPath": "",
+		"OutputFolder": "C:\\Program Files (x86)\\Visual MASM\\Projects\\Intento2\\",
+		"OutputFile": "\"C:\\Program Files (x86)\\Visual MASM\\Projects\\Intento2\\Release\\Animacion.exe\"",
+		"SizeInBytes": 6656,
+		"Build": true
+	},
+	"Files": [
+		{
+			"Id": "0B883B1E-A182-47D7-840C-79FB2D9BDA94",
+			"Name": "principal.asm",
+			"Created": "19/06/2024 12:39:32 p. m.",
+			"Type": "pftASM",
+			"Path": "C:\\Program Files (x86)\\Visual MASM\\Projects\\Intento2\\",
+			"IsOpen": true,
+			"AssembleFile": true,
+			"ChildFileRCId": "",
+			"ChildFileASMId": "",
+			"ParentFileId": "4686353C-5B0D-4050-BEC5-FDF4A7F0A8DC",
+			"OutputFile": "\"C:\\Program Files (x86)\\Visual MASM\\Projects\\Intento2\\Release\\principal.obj\""
+		},
+		{
+			"Id": "E504788E-3795-461F-8441-D4F9C475227C",
+			"Name": "librerias.asm",
+			"Created": "19/06/2024 12:39:32 p. m.",
+			"Type": "pftASM",
+			"Path": "C:\\Program Files (x86)\\Visual MASM\\Projects\\Intento2\\",
+			"IsOpen": true,
+			"AssembleFile": true,
+			"ChildFileRCId": "",
+			"ChildFileASMId": "",
+			"ParentFileId": "",
+			"OutputFile": "\"C:\\Program Files (x86)\\Visual MASM\\Projects\\Intento2\\Release\\librerias.obj\""
+		},
+		{
+			"Id": "CAC1B241-CB60-4B88-8CCB-E73838E954B7",
+			"Name": "Manifest.xml",
+			"Created": "19/06/2024 12:39:32 p. m.",
+			"Type": "pftManifest",
+			"Path": "C:\\Program Files (x86)\\Visual MASM\\Projects\\Intento2\\",
+			"IsOpen": false,
+			"AssembleFile": false,
+			"ChildFileRCId": "",
+			"ChildFileASMId": "",
+			"ParentFileId": "",
+			"OutputFile": ""
+		},
+		{
+			"Id": "4686353C-5B0D-4050-BEC5-FDF4A7F0A8DC",
+			"Name": "ventana.dlg",
+			"Created": "19/06/2024 12:39:32 p. m.",
+			"Type": "pftDLG",
+			"Path": "C:\\Program Files (x86)\\Visual MASM\\Projects\\Intento2\\",
+			"IsOpen": true,
+			"AssembleFile": false,
+			"ChildFileRCId": "0F86B7BF-2945-4E1B-B9A6-EDE2E8C0653A",
+			"ChildFileASMId": "0B883B1E-A182-47D7-840C-79FB2D9BDA94",
+			"ParentFileId": "",
+			"OutputFile": ""
+		},
+		{
+			"Id": "0F86B7BF-2945-4E1B-B9A6-EDE2E8C0653A",
+			"Name": "recursos.rc",
+			"Created": "19/06/2024 12:39:32 p. m.",
+			"Type": "pftRC",
+			"Path": "C:\\Program Files (x86)\\Visual MASM\\Projects\\Intento2\\",
+			"IsOpen": true,
+			"AssembleFile": true,
+			"ChildFileRCId": "",
+			"ChildFileASMId": "",
+			"ParentFileId": "4686353C-5B0D-4050-BEC5-FDF4A7F0A8DC",
+			"OutputFile": "\"C:\\Program Files (x86)\\Visual MASM\\Projects\\Intento2\\Release\\recursos.res\""
+		}
+	]
+}
